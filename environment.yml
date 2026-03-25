@@ -5,12 +5,19 @@ dependencies:
  - python=3.12
  - bokeh
  - cartopy
+ - cdsapi
  - dask[complete]
+ - fiona
+ - folium>=0.12
+ - gcsfs
  - geoviews
  - h5netcdf
  - jupyterlab
  - hvplot
+ - mapclassify
+ - matplotlib
  - panel
  - pyproj
  - xarray
+ - zarr
 
