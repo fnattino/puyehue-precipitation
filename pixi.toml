@@ -1,0 +1,27 @@
+[workspace]
+authors = ["Francesco Nattino <f.nattino@esciencecenter.nl>"]
+channels = ['conda-forge']
+name = "SM2RAIN"
+platforms = ['osx-arm64']
+version = "0.1.0"
+
+[dependencies]
+python = "3.12.*"
+bokeh = "*"
+cartopy = "*"
+cdsapi = "*"
+dask = "*"
+fiona = "*"
+folium = ">=0.12"
+gcsfs = "*"
+geoviews = "*"
+h5netcdf = "*"
+jupyterlab = "*"
+hvplot = "*"
+mapclassify = "*"
+matplotlib = "*"
+panel = "*"
+pyproj = "*"
+xarray = "*"
+zarr = "*"
+h5py = ">=3.16.0,<4"

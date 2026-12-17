@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="limite_area" id="limite_area">
+	<SimpleField name="id" type="float"></SimpleField>
+</Schema>
+<Folder><name>limite_area</name>
+  <Placemark id="limite_area.1">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>-73.0600259481539,-40.2894362526422 -71.7722231215106,-40.2907176484896 -71.7709417256632,-40.9057876552446 -73.0625887398487,-40.9045062593972 -73.0600259481539,-40.2894362526422</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>
